@@ -27,7 +27,7 @@ function App() {
             Antonio Sabbatella
           </h1>
           <h2 className="text-lg md:text-xl text-neutral-600 mb-6 font-medium">
-            MSc Data Science (110L) | AI Research Engineer
+            AI / ML Engineer | MSc Data Science (110L)
           </h2>
           <div className="flex gap-4">
             {SOCIAL_LINKS.map((link) => (
@@ -103,6 +103,9 @@ function App() {
 
         {/* PUBLICATIONS */}
         <Section title="Publications">
+            <p className="text-sm text-neutral-500 mb-6">
+                132 citations, h-index 5 (Google Scholar, December 2026)
+            </p>
             <div className="space-y-6">
                 {PUBLICATIONS.map((pub, idx) => (
                     <PublicationItem key={idx} pub={pub} />
