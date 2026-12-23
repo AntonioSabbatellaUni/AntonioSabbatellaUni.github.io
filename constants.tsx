@@ -73,7 +73,7 @@ export const EXPERIENCES: Experience[] = [
     role: "Software Engineer (AI / LLM Systems)",
     company: "AI Startup",
     location: "Zug, Switzerland",
-    period: "Mar 2026 – Nov 2026",
+    period: "2026",
     description: [
       "Built LLM post-training and evaluation workflows (SFT, DPO, best-of-N generation with test verification).",
       "Worked on LLM serving with vLLM, including KV-cache quantization, and benchmarked serving engines."
